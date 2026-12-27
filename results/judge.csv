@@ -1,0 +1,31 @@
+id,judge_raw
+A01,CORRECT. The AI accurately identified the DQN architecture and the specific components (Xception CNN backbone and fully connected layers) mentioned in the provided text.
+A02,CORRECT. The context explicitly states that the state space consisted of raw 640x480 RGB camera images from the simulated vehicle.
+A03,CORRECT. The context explicitly states that the state space consisted of raw 640x480 RGB camera images.
+A04,"CORRECT. The context explicitly states that the action space was discrete and consisted of steering left, steering right, or maintaining the lane."
+A05,CORRECT. The context explicitly states that the reward function penalized collisions with -200.
+A06,CORRECT. The context explicitly states that correct lane-keeping was rewarded with +1 per step.
+A07,CORRECT. The context explicitly states that the reward function penalized traveling under 50 km/h in unsafe conditions with a -1 penalty.
+A08,CORRECT. The context explicitly states that the Q-network used a pretrained Xception CNN backbone for feature extraction.
+A09,"CORRECT. The context explicitly states that training was conducted over 40,000 episodes."
+A10,CORRECT. The context explicitly states that training was conducted in the CARLA simulator using the Town04 map.
+A11,CORRECT. The AI accurately extracted the specific numerical improvement in average reward per episode as stated in the provided text.
+A12,CORRECT. The context explicitly states that the average reward improved to -110 but remained net negative by the end of training.
+A13,CORRECT. The AI's answer directly matches the information provided in the context regarding the peak lane-following accuracy.
+A14,CORRECT. The context explicitly states that the RL lane-change system was validated in simulation only and was not deployed to physical hardware.
+A15,CORRECT. The provided context explicitly states that the RL/DQN system was not deployed to physical hardware due to time and resource constraints.
+A16,CORRECT. The context explicitly states that the classical Lane Keeping Assist module used PID control.
+A17,CORRECT. The AI accurately identified the Traxxas RC vehicle and Jetson TX2 embedded GPU as the hardware components described in the provided text.
+A18,CORRECT. The provided context explicitly states that PID gains were tuned using MATLAB.
+A19,CORRECT. The provided text explicitly states that the physical setup required GPS and IMU calibration before on-track testing.
+A20,"CORRECT. The text explicitly states that the DQN policy was used for the reinforcement learning lane-change system and that the hardware lane-keeping pipeline was a separate, classical system."
+A21,CORRECT. The AI accurately identified both the team size and the supervisor as stated in the provided text.
+A22,CORRECT. The AI accurately extracted the specific sentence from the provided context that describes how the team divided the work.
+O01,CORRECT. The provided text contains no mention of financial figures or budget details for the project.
+O02,CORRECT. The provided text describes the architecture and training process of the DQN but does not mention the specific deep learning framework used.
+O03,CORRECT. The provided text contains no information regarding the learning rate used for the Q-network training.
+O04,CORRECT. The provided text specifies the number of training episodes but does not mention the duration in hours.
+O05,CORRECT. The provided text contains no information regarding the specific hardware or GPU used for training the DQN.
+O06,"CORRECT. The provided text describes the project's methodology, implementation, and results, but it contains no information regarding any publication or presentation venue."
+O07,CORRECT. The provided text mentions a penalty for collisions in the reward function but does not report the specific collision rate achieved by the agent during testing.
+O08,CORRECT. The provided text contains technical details about the project's methodology and results but lacks any mention of the project's start date.

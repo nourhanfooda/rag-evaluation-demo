@@ -1,0 +1,670 @@
+id,answer,retrieved,context
+A01,"The reinforcement learning lane-change system used a Deep Q-Network (DQN) architecture with a pretrained Xception CNN backbone for feature extraction, followed by fully connected layers.",1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A02,The RL agent used raw 640x480 RGB camera images from the simulated vehicle as its state input.,1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A03,The resolution of the images the RL agent received was 640x480.,1;2;3,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A04,"The RL agent could choose from three discrete actions: steer left, steer right, or maintain lane.",1;2;3,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A05,The reward function penalized collisions with -200.,1;2;3,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A06,Correct lane-keeping was rewarded with +1 per step.,1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A07,The agent received a -1 penalty when traveling under 50 km/h in unsafe conditions.,2;1;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A08,The Q-network used a pretrained Xception CNN backbone for feature extraction.,1;2;3,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A09,"The agent was trained for 40,000 episodes.",2;1;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A10,The CARLA simulator and the Town04 map were used for training.,2;1;4,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A11,The average reward per episode improved from approximately -205 at the start of training to -110 by the end.,2;1;4,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A12,"No, the average reward remained net negative overall.",2;1;4,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A13,Peak lane-following accuracy reached 86% on held-out test scenarios.,2;1;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A14,"No, the RL lane-change system was validated in CARLA simulation only and was not deployed to physical hardware due to time and resource constraints.",2;3;1,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions."
+A15,The RL system was not deployed to physical hardware due to time and resource constraints.,2;3;4,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A16,The hardware lane keeping module used PID control.,3;4;1,"Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions."
+A17,"The test vehicle used was a Traxxas RC test vehicle, and the embedded computer was a Jetson TX2 embedded GPU.",3;4;2,"Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware."
+A18,MATLAB was used to tune the PID gains.,3;2;4,"Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A19,GPS and IMU calibration.,3;4;2,"Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware."
+A20,"No. According to the text, the DQN policy was used for the reinforcement learning lane-change system, while the hardware lane-keeping pipeline was a separate, classical system.",1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+A21,The project was a five-person team effort supervised by Dr. Mohamed Saeed Darweesh.,4;2;3,"The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+A22,"Individual contributions were split across the RL/DQN and path-planning system, the classical hardware lane-keeping pipeline, and hardware integration and on-track testing.",4;2;1,"The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions."
+O01,The provided text does not contain information regarding the total budget for the project.,2;4;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+O02,The provided text does not state which deep learning framework was used to build the DQN.,1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+O03,The provided text does not state what learning rate was used to train the Q-network.,1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+O04,The provided text does not state how many hours training took.,2;4;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+O05,The provided text does not state what GPU was used to train the DQN.,1;2;4,"The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing."
+O06,The provided text does not state where the project was published or presented.,4;2;3,"The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+O07,The provided text does not state the collision rate of the agent on the test scenarios.,2;1;3,"Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware.
+
+The reinforcement learning lane-change system used a Deep Q-Network
+    (DQN) architecture. The state space consisted of raw 640x480 RGB camera
+    images from the simulated vehicle. The action space was discrete: steer
+    left, steer right, or maintain lane. The reward function penalized
+    collisions heavily (-200), rewarded correct lane-keeping (+1 per step),
+    and penalized traveling under 50 km/h in unsafe conditions (-1). The
+    Q-network used a pretrained Xception CNN backbone for feature extraction
+    from the raw image input, followed by fully connected layers estimating
+    Q-values for each of the three discrete actions.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing."
+O08,The provided text does not state the year the team started the project.,4;3;2,"The project was a five-person team effort supervised by
+    Dr. Mohamed Saeed Darweesh. Individual contributions were split across
+    the RL/DQN and path-planning system, the classical hardware
+    lane-keeping pipeline, and hardware integration and on-track testing.
+
+Separately from the RL system, a classical Lane Keeping Assist (LKA)
+    module was deployed on physical hardware: a Traxxas RC test vehicle
+    equipped with a Jetson TX2 embedded GPU. This module used computer
+    vision (image undistortion and lane detection) combined with PID
+    control rather than a learned policy. PID gains were tuned using
+    MATLAB, and the physical setup required GPS and IMU calibration before
+    on-track testing.
+
+Training was conducted over 40,000 episodes in the CARLA simulator,
+    Town04 map. Average reward per episode improved from approximately -205
+    at the start of training to -110 by the end, though it remained net
+    negative overall. Peak lane-following accuracy reached 86% on held-out
+    test scenarios. The RL/DQN lane-change system was validated in CARLA
+    simulation only; due to time and resource constraints, it was not
+    deployed to physical hardware."
