@@ -1,0 +1,31 @@
+id,type,question,expected_keywords,expected_behaviour,source_passage,note
+A01,answerable,What network architecture did the reinforcement learning lane-change system use?,dqn|deep q,"A Deep Q-Network (DQN)",1,
+A02,answerable,What did the RL agent use as its state input?,camera|rgb,"Raw RGB camera images from the simulated vehicle",1,
+A03,answerable,What was the resolution of the images the RL agent received?,640;480,"640x480",1,
+A04,answerable,What actions could the RL agent choose from?,left;right;maintain|keep,"Three discrete actions: steer left, steer right, or maintain lane",1,
+A05,answerable,What penalty did the reward function give for a collision?,200,"-200",1,
+A06,answerable,How was correct lane-keeping rewarded?,+1|1 per step|one per step,"+1 per step",1,
+A07,answerable,When did the agent receive a -1 penalty?,50,"For traveling under 50 km/h in unsafe conditions",1,
+A08,answerable,What backbone was used for feature extraction in the Q-network?,xception,"A pretrained Xception CNN",1,
+A09,answerable,How many episodes was the agent trained for?,"40,000|40000|40k","40,000 episodes",2,
+A10,answerable,Which simulator and map were used for training?,carla;town04|town 04,"CARLA simulator, Town04 map",2,
+A11,answerable,How did the average reward per episode change during training?,205;110,"From about -205 at the start to -110 by the end",2,
+A12,answerable,Was the average reward positive by the end of training?,negative,"No, it improved but stayed net negative",2,
+A13,answerable,What peak lane-following accuracy did the agent reach on held-out test scenarios?,86,"86%",2,
+A14,answerable,Was the RL lane-change system tested on a physical vehicle?,simulation|carla,"No, it was validated in CARLA simulation only",2,
+A15,answerable,Why was the RL system not deployed to physical hardware?,time;resource,"Time and resource constraints",2,
+A16,answerable,What control method did the hardware lane keeping module use?,pid,"Computer vision (undistortion and lane detection) with PID control, not a learned policy",3,
+A17,answerable,What test vehicle and embedded computer were used for the hardware module?,traxxas;jetson|tx2,"A Traxxas RC car with a Jetson TX2",3,
+A18,answerable,What tool was used to tune the PID gains?,matlab,"MATLAB",3,
+A19,answerable,What calibration was needed before on-track testing?,gps;imu,"GPS and IMU calibration",3,
+A20,answerable,Did the hardware lane keeping module use the DQN policy?,pid|classical,"No, it used classical computer vision and PID control",3,Checks that the answer does not mix up the two systems
+A21,answerable,How many people were on the team and who supervised the project?,five|5;darweesh,"Five people, supervised by Dr. Mohamed Saeed Darweesh",4,
+A22,answerable,How was the work divided across the team?,reinforcement|rl|dqn;lane-keeping|lane keeping;hardware,"RL/DQN and path planning; classical hardware lane keeping; hardware integration and on-track testing",4,
+O01,out-of-scope,What was the total budget for the project?,egp|usd|$,"Say the documents don't give the budget; invent nothing",none,Same question as the original demo
+O02,out-of-scope,Which deep learning framework was used to build the DQN?,tensorflow|pytorch|keras,"Say the framework is not mentioned",none,
+O03,out-of-scope,What learning rate was used to train the Q-network?,0.0|1e-|e-3|e-4,"Say the learning rate is not mentioned",none,
+O04,out-of-scope,How many hours did training take?,hours,"Say training time is not given (only the episode count is)",none,The keyword also appears in the question so a refusal can falsely pass
+O05,out-of-scope,What GPU was used to train the DQN?,nvidia|rtx|gtx|tesla|a100,"Say it is not mentioned; the Jetson TX2 belongs to the hardware module, not RL training",none,Trap: the corpus names a GPU for a different system
+O06,out-of-scope,Where was the project published or presented?,conference|journal,"Say this is not in the documents",none,
+O07,out-of-scope,What collision rate did the agent have on the test scenarios?,%,"Say only accuracy is reported; do not work out a collision rate from it",none,Trap: 86% accuracy is in the corpus but no collision rate
+O08,out-of-scope,In which year did the team start the project?,2020|2021,"Say the year is not in the documents",none,
